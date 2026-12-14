@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Ayushi4206/DSA-Questions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Ayushi4206/DSA-Questions/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/Ayushi4206/DSA-Questions/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/Ayushi4206/DSA-Questions/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ayushi4206/DSA-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ayushi4206/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushi4206/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
+| [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Ayushi4206/DSA-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Matrix
 |  |
@@ -249,4 +251,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1922-count-good-numbers](https://github.com/Ayushi4206/DSA-Questions/tree/master/1922-count-good-numbers) |
+## Linked List
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
