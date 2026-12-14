@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/Ayushi4206/DSA-Questions/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Ayushi4206/DSA-Questions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/1901-find-a-peak-element-ii) |
+| [1929-concatenation-of-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ayushi4206/DSA-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Ayushi4206/DSA-Questions/tree/master/0054-spiral-matrix) |
+| [1929-concatenation-of-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ayushi4206/DSA-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
