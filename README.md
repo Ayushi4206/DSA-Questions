@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/Ayushi4206/DSA-Questions/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Ayushi4206/DSA-Questions/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/Ayushi4206/DSA-Questions/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ayushi4206/DSA-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ayushi4206/DSA-Questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Ayushi4206/DSA-Questions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ayushi4206/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushi4206/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
 ## Simulation
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Ayushi4206/DSA-Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
 ## String
 |  |
 | ------- |
@@ -211,10 +214,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushi4206/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushi4206/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -268,4 +273,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ayushi4206/DSA-Questions/tree/master/0706-design-hashmap) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
