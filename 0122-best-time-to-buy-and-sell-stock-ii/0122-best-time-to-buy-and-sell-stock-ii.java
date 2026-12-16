@@ -3,10 +3,8 @@ class Solution {
         int maxprofit=0;
         for(int i=0;i<prices.length-1;i++){
             int profit=0;
-            int bp = prices[i];
-            int sp= prices[i+1];
-            if(sp>bp){
-                profit = sp-bp;
+            if(prices[i+1]>prices[i]){
+                profit = prices[i+1]-prices[i];
             }
             maxprofit+=profit;
         }
