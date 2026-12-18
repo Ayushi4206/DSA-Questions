@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/Ayushi4206/DSA-Questions/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Ayushi4206/DSA-Questions/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/Ayushi4206/DSA-Questions/tree/master/0875-koko-eating-bananas) |
+| [0881-boats-to-save-people](https://github.com/Ayushi4206/DSA-Questions/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ayushi4206/DSA-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ayushi4206/DSA-Questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ayushi4206/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0680-valid-palindrome-ii) |
+| [0881-boats-to-save-people](https://github.com/Ayushi4206/DSA-Questions/tree/master/0881-boats-to-save-people) |
 | [1768-merge-strings-alternately](https://github.com/Ayushi4206/DSA-Questions/tree/master/1768-merge-strings-alternately) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ayushi4206/DSA-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ayushi4206/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushi4206/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
+| [0881-boats-to-save-people](https://github.com/Ayushi4206/DSA-Questions/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/Ayushi4206/DSA-Questions/tree/master/0912-sort-an-array) |
 ## Simulation
 |  |
@@ -190,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/Ayushi4206/DSA-Questions/tree/master/0410-split-array-largest-sum) |
 | [0680-valid-palindrome-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0680-valid-palindrome-ii) |
+| [0881-boats-to-save-people](https://github.com/Ayushi4206/DSA-Questions/tree/master/0881-boats-to-save-people) |
 | [1903-largest-odd-number-in-string](https://github.com/Ayushi4206/DSA-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Prefix Sum
 |  |
@@ -334,4 +338,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0229-majority-element-ii) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Ayushi4206/DSA-Questions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
