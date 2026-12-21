@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Ayushi4206/DSA-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Ayushi4206/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/Ayushi4206/DSA-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushi4206/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ayushi4206/DSA-Questions/tree/master/0706-design-hashmap) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Ayushi4206/DSA-Questions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Ayushi4206/DSA-Questions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Ayushi4206/DSA-Questions/tree/master/0344-reverse-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/Ayushi4206/DSA-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushi4206/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0680-valid-palindrome-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/Ayushi4206/DSA-Questions/tree/master/0796-rotate-string) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ayushi4206/DSA-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayushi4206/DSA-Questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0219-contains-duplicate-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/Ayushi4206/DSA-Questions/tree/master/0424-longest-repeating-character-replacement) |
 ## Recursion
 |  |
 | ------- |
