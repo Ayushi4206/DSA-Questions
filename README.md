@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Ayushi4206/DSA-Questions/tree/master/0567-permutation-in-string) |
 | [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ayushi4206/DSA-Questions/tree/master/0706-design-hashmap) |
+| [0981-time-based-key-value-store](https://github.com/Ayushi4206/DSA-Questions/tree/master/0981-time-based-key-value-store) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Ayushi4206/DSA-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Matrix
 |  |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/Ayushi4206/DSA-Questions/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Ayushi4206/DSA-Questions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Ayushi4206/DSA-Questions/tree/master/0875-koko-eating-bananas) |
+| [0981-time-based-key-value-store](https://github.com/Ayushi4206/DSA-Questions/tree/master/0981-time-based-key-value-store) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ayushi4206/DSA-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Ayushi4206/DSA-Questions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Ayushi4206/DSA-Questions/tree/master/1539-kth-missing-positive-number) |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Ayushi4206/DSA-Questions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/Ayushi4206/DSA-Questions/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/Ayushi4206/DSA-Questions/tree/master/0796-rotate-string) |
+| [0981-time-based-key-value-store](https://github.com/Ayushi4206/DSA-Questions/tree/master/0981-time-based-key-value-store) |
 | [1021-remove-outermost-parentheses](https://github.com/Ayushi4206/DSA-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ayushi4206/DSA-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/Ayushi4206/DSA-Questions/tree/master/1768-merge-strings-alternately) |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/Ayushi4206/DSA-Questions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0705-design-hashset](https://github.com/Ayushi4206/DSA-Questions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ayushi4206/DSA-Questions/tree/master/0706-design-hashmap) |
+| [0981-time-based-key-value-store](https://github.com/Ayushi4206/DSA-Questions/tree/master/0981-time-based-key-value-store) |
 ## Hash Function
 |  |
 | ------- |
